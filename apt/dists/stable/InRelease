@@ -1,0 +1,29 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Tue, 22 Dec 2026 00:25:16 +0000
+Label: Ghostty Union
+Origin: Ghostty Union
+Suite: stable
+MD5Sum:
+ c4a33447b0e1cf3e5424c90235763b49             1090 main/binary-amd64/Packages
+ 31e32a8c1b59cf823b0d081ed7fa4e2d              693 main/binary-amd64/Packages.gz
+SHA1:
+ 8961b92dbac15b75403eee41032061709638e770             1090 main/binary-amd64/Packages
+ a965750392bfb60f683c582cea703462ad8110ad              693 main/binary-amd64/Packages.gz
+SHA256:
+ 2edd5cb5ec8b952f32daf42c58c475d34b8332c1c373ae880277a1c06a4394ef             1090 main/binary-amd64/Packages
+ f715310f6147b5a8aba318b191f6e60743b33f19a1ed0a5ae86e13be96d1d63a              693 main/binary-amd64/Packages.gz
+SHA512:
+ 3861b0bf3ce797d127796c1e91a50b46f8b5a6849eb4d398e4a57de2f6c1be3fc78c1dc7f81b4ee1588e269476b28e46fab171e18de334d13b777d20c3436fd5             1090 main/binary-amd64/Packages
+ 082ebbba4b9c61c21180c19299005ec7c16e6947f99112d61d7d5bffe52bc73262df031c499558868958b0a4d7755cdd61be074678855c0cf8a95fbee5d6306e              693 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYIAB0WIQSi4aPKjuz0qmIdm+0D7nIJ04kIsAUCaynDbQAKCRAD7nIJ04kI
+sHSLAQDtc+4VG8dPsUooOX5tVumqGA+RY9DoBgG8pu3mSi4sngD/dAKkL2kIXH5X
+14LT7UOYgZMbSrU/uTW2nH3C+Ea1oA8=
+=A4FJ
+-----END PGP SIGNATURE-----

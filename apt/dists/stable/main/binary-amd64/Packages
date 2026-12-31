@@ -40,3 +40,24 @@ Description: Native Qt6 terminal emulator powered by libghostty-vt
  Solar Forge styling, dynamic nested split panes, session restoration, and a
  live system telemetry cockpit bar.
 
+Package: ghostty-union
+Architecture: amd64
+Version: 1.8.1-1
+Priority: optional
+Section: x11
+Maintainer: Andrew Klapper <ak475826@gmail.com>
+Installed-Size: 14524
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.8.2), libqt6network6 (>= 6.7.2), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 11)
+Recommends: qt6-wayland, network-manager
+Filename: pool/main/g/ghostty-union/ghostty-union_1.8.1-1_amd64.deb
+Size: 3403904
+MD5sum: c67aab6a8eabb125b66eb1442de489e3
+SHA1: 6eb3f43cc4f3a19a654df262eef10cf878386099
+SHA256: 6db38e543da20878651807395542e8aba1192d5efba7b2a675d0ff0214dc7004
+SHA512: 99ab73f724dac82f63b8637ed2187963665af9468c0a9d99dab0c4755da39258282ea3204d822d0cea5012b2ccc949812051b617c08e902dae9c0bbb5a5432d2
+Homepage: https://github.com/AndrewK4758/ghostty-union
+Description: Native Qt6 terminal emulator powered by libghostty-vt
+ Ghostty Union is a Qt6 Widgets terminal emulator built on libghostty-vt with
+ Solar Forge styling, dynamic nested split panes, session restoration, and a
+ live system telemetry cockpit bar.
+
